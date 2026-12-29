@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_17",
+  "package": "dev.wisdomlag.serenesweatcropsmod.mixin",
+  "refmap": "mixins.serenesweatcropsmod.refmap.json",
+  "mixins": [
+    "SeasonalCropGrowthHandlerMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
